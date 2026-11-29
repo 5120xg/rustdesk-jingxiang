@@ -30,8 +30,7 @@ public sources.
 
 Upstream example private-key literals in five server README translations have been
 replaced by placeholders. The v1.5 image builds the API and admin UI from this
-tree. The [previous source snapshot](https://github.com/5120xg/rustdesk-reviewed-source)
-documents the earlier images.
+tree.
 
 The upstream sample device records have since been removed from
 `server/db_v2.sqlite3`. It retains only the schema needed by SQLx compile-time
