@@ -1,0 +1,41 @@
+/* Phones share the existing routes, actions and Element Plus theme. Desktop keeps its sidebar. */
+@media (max-width: 767px) {
+  .app-main .el-card { --el-card-padding: 12px; }
+  .app-main .info-form, .app-main .form-card, .el-dialog .dialog-form { width: 100%; max-width: 100%; box-sizing: border-box; }
+  .app-main .el-form-item, .el-dialog .el-form-item { display: flex; flex-direction: column; align-items: stretch; margin-right: 0; }
+  .app-main .el-form-item > .el-form-item__label, .el-dialog .el-form-item > .el-form-item__label {
+    width: auto !important; height: auto; line-height: 1.4; justify-content: flex-start; padding: 0 0 6px;
+  }
+  .app-main .el-form-item > .el-form-item__content, .el-dialog .el-form-item > .el-form-item__content {
+    min-width: 0; margin-left: 0 !important; gap: 6px;
+  }
+  .app-main .list-query .el-form { display: grid; gap: 12px; }
+  .app-main .list-query .el-form-item { margin: 0; }
+  .app-main .list-query :is(.el-input, .el-select, .el-date-editor) { width: 100%; max-width: 100%; }
+  .app-main .list-query .el-button, .el-dialog .el-button, .app-main .form-card .el-button { margin-left: 0; min-height: 44px; }
+  .app-main .el-input__wrapper, .app-main .el-select__wrapper, .el-dialog .el-input__wrapper { min-height: 44px; box-sizing: border-box; }
+  .app-main .el-pagination { flex-wrap: wrap; gap: 6px; justify-content: flex-start; white-space: normal; }
+  .app-main .el-pagination > * { margin: 0; }
+  .app-main .el-pager { flex-wrap: wrap; }
+  /* A 500px sticky action column otherwise covers the entire device table on a phone. */
+  .app-main .el-table :is(.el-table-fixed-column--left, .el-table-fixed-column--right) { position: static !important; }
+  .app-main .el-table .table-actions .cell { display: flex; flex-wrap: wrap; gap: 6px; }
+  .app-main .el-table .table-actions .el-button { min-height: 44px; margin: 0; }
+  .el-overlay .el-dialog, .el-overlay .el-message-box { box-sizing: border-box; max-width: calc(100% - 24px); }
+  .el-overlay .el-dialog { width: calc(100% - 24px); margin-block: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-bottom)); }
+  .el-dialog .el-dialog__footer { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 6px; }
+
+  .mobile-users { min-height: 3rem; }
+  .mobile-user { padding-block: 12px; }
+  .mobile-user + .mobile-user { border-top: 1px solid var(--el-border-color-lighter); }
+  .mobile-user header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .mobile-user header > div, .mobile-user dd { min-width: 0; overflow-wrap: anywhere; }
+  .mobile-user small { display: block; color: var(--el-text-color-regular); }
+  .mobile-user summary { cursor: pointer; padding-block: 12px; line-height: 20px; }
+  .mobile-user dl { display: grid; grid-template-columns: minmax(4em, 32%) 1fr; gap: 8px; margin: 0 0 12px; }
+  .mobile-user dt { color: var(--el-text-color-regular); }
+  .mobile-user dd { margin: 0; }
+  .mobile-user .user-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+  .mobile-user .el-button { min-height: 44px; margin: 0; }
+}
+
